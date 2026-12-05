@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/loop_slm/__init__.py
+src/loop_slm/checkpointing.py
+src/loop_slm/llama.py
+src/loop_slm/recurrent.py
+src/loop_slm/trainer.py
+src/loop_slm.egg-info/PKG-INFO
+src/loop_slm.egg-info/SOURCES.txt
+src/loop_slm.egg-info/dependency_links.txt
+src/loop_slm.egg-info/requires.txt
+src/loop_slm.egg-info/top_level.txt
+tests/test_checkpointing.py
+tests/test_recurrent.py
+tests/test_recurrent_llama.py
+tests/test_trainer.py
