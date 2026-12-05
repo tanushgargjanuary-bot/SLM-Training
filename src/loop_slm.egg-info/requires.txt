@@ -1,0 +1,6 @@
+torch<3,>=2.4
+transformers==4.57.1
+
+[dev]
+pytest<9,>=8
+ruff<1,>=0.6
