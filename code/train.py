@@ -3,12 +3,9 @@
 # Cost: 0 (Boss PC)
 # Tool: Unsloth (Free open-source) or QLoRA (Free open-source)
 
-import os
-import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer, TrainingArguments
 from datasets import load_dataset
+from transformers import AutoModelForCausalLM, AutoTokenizer, TrainingArguments
 from trl import SFTTrainer
-from code.loop_block import LoopTransformerBlock  # Custom NVIDIA Loop Block
 
 # 1. Load LFM 1.7B Base (Free)
 model_id = "LiquidAI/LFM3-1.7B-Base"
