@@ -26,7 +26,7 @@ jobs:
         run: pytest
       - name: Validate Kaggle notebook JSON
         run: python -c "import json; json.load(open('notebooks/kaggle_gpu_smoke_test.ipynb', encoding='utf-8'))"
-      - name: Apply safe Ruff autofixes
-        run: ruff check --fix .
+      - name: Validate Colab notebook JSON
+        run: python -c "import json; json.load(open('code/colab_train.ipynb', encoding='utf-8'))"
       - name: Lint
         run: ruff check .

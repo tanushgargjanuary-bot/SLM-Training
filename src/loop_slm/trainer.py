@@ -2,9 +2,10 @@
 
 from __future__ import annotations
 
+from collections.abc import Callable, Iterable
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Callable, Iterable
+from typing import Any
 
 import torch
 from torch import nn
@@ -43,7 +44,7 @@ def maybe_compile(model: nn.Module, enabled: bool) -> nn.Module:
         return model
     try:
         return torch.compile(model)  # type: ignore[return-value]
-    except Exception:
+    except (RuntimeError, OSError, ImportError, TypeError, ValueError, NotImplementedError):
         return model
 
 

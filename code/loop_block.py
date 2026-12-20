@@ -2,8 +2,8 @@
 # Based on NVIDIA Dory (3.97B) logic: 8-layer input, 20-layer shared recurrent (loops 1-4), 8-layer output
 # Integrated into LiquidAI LFM3-1.7B (1.73B)
 
-import torch
-import torch.nn as nn
+from torch import nn
+
 
 class LoopTransformerBlock(nn.Module):
     def __init__(self, hidden_size=2048, num_heads=16, loop_count=4):

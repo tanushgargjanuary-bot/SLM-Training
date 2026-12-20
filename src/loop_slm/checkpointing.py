@@ -15,7 +15,6 @@ from typing import Any
 import torch
 from torch import nn
 
-
 FORMAT_VERSION = 1
 
 
